@@ -1,0 +1,130 @@
+[
+ {
+        "Table_name": "con_lims_stability_chamber_condition",
+        "PK": ["stability_chamber_condition_uid"],
+        "NN": ["schedule_plan_id", "schedule_condition_id", "chamber_condition_id", "stability_uid", "r_src_id"],
+        "DDL": [
+            {
+                "Name": "dap_cd",
+                "Type": "string"
+            },
+            {
+                "Name": "r_src_id",
+                "Type": "bigint"
+            },
+            {
+                "Name": "src_cd",
+                "Type": "string"
+            },
+            {
+                "Name": "fclty_cd",
+                "Type": "string"
+            },
+            {
+                "Name": "src_inst_cd",
+                "Type": "string"
+            },
+            {
+                "Name": "src_inst_nm",
+                "Type": "string"
+            },
+            {
+                "Name": "src_inst_cmnt",
+                "Type": "string"
+            },
+            {
+                "Name": "rcrd_sts_cd",
+                "Type": "string"
+            },
+            {
+                "Name": "stability_chamber_condition_uid",
+                "Type": "string"
+            },
+            {
+                "Name": "stability_type",
+                "Type": "string"
+            },
+            {
+                "Name": "stability_uid",
+                "Type": "string"
+            },
+            {
+                "Name": "schedule_plan_id",
+                "Type": "string"
+            },
+            {
+                "Name": "schedule_condition_id",
+                "Type": "string"
+            },
+            {
+                "Name": "chamber_condition_id",
+                "Type": "string"
+            },
+            {
+                "Name": "chamber_condition_name",
+                "Type": "string"
+            },
+            {
+                "Name": "chamber_condition_description",
+                "Type": "string"
+            },
+            {
+                "Name": "relative_humidity",
+                "Type": "string"
+            },
+            {
+                "Name": "temperature",
+                "Type": "string"
+            },
+            {
+                "Name": "lower_temperature",
+                "Type": "string"
+            },
+            {
+                "Name": "upper_temperature",
+                "Type": "string"
+            },
+            {
+                "Name": "temperature_unit",
+                "Type": "string"
+            },
+            {
+                "Name": "lower_temperature_unit",
+                "Type": "string"
+            },
+            {
+                "Name": "upper_temperature_unit",
+                "Type": "string"
+            },
+            {
+                "Name": "created_by",
+                "Type": "string"
+            },
+            {
+                "Name": "migrated_user",
+                "Type": "string"
+            },
+            {
+                "Name": "ins_tmstmp",
+                "Type": "timestamp"
+            },
+            {
+                "Name": "upd_tmstmp",
+                "Type": "timestamp"
+            },
+            {
+                "Name": "trnsctn_typ_cd",
+                "Type": "string"
+            },
+            {
+                "Name": "trnsctn_user_id",
+                "Type": "string"
+            },
+            {
+                "Name": "trnsctn_run_id",
+                "Type": "string"
+            }
+        ]
+    }
+    
+]

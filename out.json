@@ -1,0 +1,1713 @@
+[
+  {
+    "Table_name": "Batch_Batch",
+    "PK": [
+      "Batch_ID"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "Batch_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Batch_Number",
+        "Type": "string"
+      },
+      {
+        "Name": "Expiration_Date",
+        "Type": "date"
+      },
+      {
+        "Name": "Manufacturing_Date",
+        "Type": "date"
+      },
+      {
+        "Name": "Batch_Status_Code",
+        "Type": "string"
+      },
+      {
+        "Name": "Supplier_Batch",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_Process_Order",
+    "PK": [
+      "Process_Order_ID"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "Process_Order_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Process_Order_Number",
+        "Type": "string"
+      },
+      {
+        "Name": "Campaign",
+        "Type": "string"
+      },
+      {
+        "Name": "Release_Date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Quantity",
+        "Type": "double precision"
+      },
+      {
+        "Name": "UOM_Code",
+        "Type": "string"
+      },
+      {
+        "Name": "UOM_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Batch_Number",
+        "Type": "string"
+      },
+      {
+        "Name": "Production_Version_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "BOM_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Recipe_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Batch_ID",
+        "Type": "bigint"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_Recipe",
+    "PK": [
+      "Recipe_ID"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "Recipe_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Recipe_Number",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_Production_Version",
+    "PK": [
+      "Production_Version_ID"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "Production_Version_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Production_Version_Number",
+        "Type": "string"
+      },
+      {
+        "Name": "Production_Version_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Min_Lot_Size",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Max_Lot_Size",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Validity_Start_Date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Validity_End_Date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Recipe_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "BOM_ID",
+        "Type": "bigint"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_Inspection_Lot",
+    "PK": [
+      "Inspection_Lot_ID"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "Inspection_Lot_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Inspection_Lot_Number",
+        "Type": "string"
+      },
+      {
+        "Name": "Lot_Type",
+        "Type": "string"
+      },
+      {
+        "Name": "Usage_Decision_Made_Date",
+        "Type": "date"
+      },
+      {
+        "Name": "Usage_Decision_Type_Code",
+        "Type": "string"
+      },
+      {
+        "Name": "Usage_Decision_Type_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Quantity",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Quantity_UOM",
+        "Type": "string"
+      },
+      {
+        "Name": "Batch_ID",
+        "Type": "bigint"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_LIMS_Property",
+    "PK": [
+      "r_src_id",
+      "Result_Replicate_ID",
+      "Result_Replicate_Number",
+      "Limit_Type_ID",
+      "Spec_ID",
+      "Spec_Version_ID",
+      "Spec_Param_Limit_Type_Sequence_ID"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "r_src_id",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Result_Replicate_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Replicate_Number",
+        "Type": "decimal(18,0)"
+      },
+      {
+        "Name": "Limit_Type_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Version_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Limit_Type_Sequence_ID",
+        "Type": "decimal(18,0)"
+      },
+      {
+        "Name": "Sample_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Sample_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "Sample_Approval_Date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Sample_Type_Code",
+        "Type": "string"
+      },
+      {
+        "Name": "Sample_Type_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "Sample_Comments",
+        "Type": "string"
+      },
+      {
+        "Name": "Sample_Status_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Sampling_Plan_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Sampling_Level",
+        "Type": "string"
+      },
+      {
+        "Name": "Sampling_Plan_Version_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Sampling_Point_Label",
+        "Type": "string"
+      },
+      {
+        "Name": "Sample_Site_Department_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Sample_Security_Department",
+        "Type": "string"
+      },
+      {
+        "Name": "Collection_Point",
+        "Type": "string"
+      },
+      {
+        "Name": "LabVantage_Batch_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Batch_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Manufacturing_Stage_Code",
+        "Type": "string"
+      },
+      {
+        "Name": "Manufacturing_Stage_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "SAP_Product_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Method_Version",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Method_Instance",
+        "Type": "decimal(18,0)"
+      },
+      {
+        "Name": "Test_Method_Performed_Date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Test_Method_Status_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_Dataset_ID",
+        "Type": "decimal(18,0)"
+      },
+      {
+        "Name": "Test_Step_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_Notes",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_Version_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_Variant_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_Remeasured_Flag",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_Remeasure_Instance",
+        "Type": "decimal(18,0)"
+      },
+      {
+        "Name": "Test_Step_Retested_Flag",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_User_Sequence",
+        "Type": "decimal(18,0)"
+      },
+      {
+        "Name": "Test_Step_Approval_Flag",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Step_Approval_Flag_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Type_Code",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Type",
+        "Type": "string"
+      },
+      {
+        "Name": "Parameter_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "Parameter_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Parameter_Type_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Default_Value",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Display_Value",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Display_Units",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Text",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_For_Analysis",
+        "Type": "decimal(28,10)"
+      },
+      {
+        "Name": "Result_UOM",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Operator",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Entry_RefTypeID",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Notes",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Report_Flag",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_Value_Status",
+        "Type": "string"
+      },
+      {
+        "Name": "Result_User_Sequence",
+        "Type": "decimal(18,0)"
+      },
+      {
+        "Name": "Number_Of_Replicates",
+        "Type": "decimal(18,0)"
+      },
+      {
+        "Name": "Lower_Control_Limit_Num",
+        "Type": "decimal(28,10)"
+      },
+      {
+        "Name": "Lower_Control_Limit_Text",
+        "Type": "string"
+      },
+      {
+        "Name": "Lower_Control_Limit_Operation",
+        "Type": "string"
+      },
+      {
+        "Name": "Upper_Control_Limit_Num",
+        "Type": "decimal(28,10)"
+      },
+      {
+        "Name": "Upper_Control_Limit_Text",
+        "Type": "string"
+      },
+      {
+        "Name": "Upper_Control_Limit_Operation",
+        "Type": "string"
+      },
+      {
+        "Name": "Overall_Final_Result",
+        "Type": "boolean"
+      },
+      {
+        "Name": "Spec_Limit_TypeID",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Condition",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Version_Effective_Date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Spec_Version_Status",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Items_DataType_Code",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Items_DataType_Desc",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Items_Limit_Label",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Items_UnitsId",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Limit_Operator1",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Limit_Operator2",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Limit_Value1",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Limit_Value2",
+        "Type": "string"
+      },
+      {
+        "Name": "Spec_Param_Limit_Value1Num",
+        "Type": "decimal(28,10)"
+      },
+      {
+        "Name": "Spec_Param_Limit_Value2Num",
+        "Type": "decimal(28,10)"
+      },
+      {
+        "Name": "Source_System_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Attribute86",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_Stability_Study",
+    "PK": [
+      "r_src_id",
+      "Study_ID"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "r_src_id",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Study_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Study_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "Alternate_Study_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Study_Type",
+        "Type": "string"
+      },
+      {
+        "Name": "Reason_For_Study",
+        "Type": "string"
+      },
+      {
+        "Name": "Protocol",
+        "Type": "string"
+      },
+      {
+        "Name": "Study_Purpose",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Study_Description",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Storage_Condition_Legacy",
+        "Type": "string"
+      },
+      {
+        "Name": "Stability_Start_Date",
+        "Type": "date"
+      },
+      {
+        "Name": "Stability_End_Date",
+        "Type": "date"
+      },
+      {
+        "Name": "Version_Status",
+        "Type": "string"
+      },
+      {
+        "Name": "Execution_Status",
+        "Type": "string"
+      },
+      {
+        "Name": "Batch_Number",
+        "Type": "string"
+      },
+      {
+        "Name": "Manufacturing_Site",
+        "Type": "string"
+      },
+      {
+        "Name": "Packaging_Site",
+        "Type": "string"
+      },
+      {
+        "Name": "Stability_Start_Date_UTC",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Stability_End_Date_UTC",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Expected_Start_Date_UTC",
+        "Type": "timestamptz"
+      },
+      {
+        "Name": "Expected_Start_Date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Time_Zero_Batch_Number",
+        "Type": "string"
+      },
+      {
+        "Name": "Batch_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Attribute24",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_Stability_TimePoint",
+    "PK": [
+      "r_src_id",
+      "Timepoint_ID"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "r_src_id",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Timepoint_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Timepoint_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "Diluent_Text",
+        "Type": "string"
+      },
+      {
+        "Name": "Timepoint_UOM",
+        "Type": "string"
+      },
+      {
+        "Name": "Age_In_Months",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Annotation",
+        "Type": "string"
+      },
+      {
+        "Name": "Parameter_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "Method",
+        "Type": "string"
+      },
+      {
+        "Name": "Method_Version",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_BOM",
+    "PK": [
+      "BOM_ID"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "BOM_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "BOM_Number",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_Stability_Studies_Timepoints",
+    "PK": [
+      "Packaging_Name",
+      "Chamber_Condition",
+      "Packaging_Orientation",
+      "r_src_id",
+      "timepoint_id",
+      "Stability_Type",
+      "Stability_id"
+    ],
+    "NN": [
+      "Attribute17",
+      "Attribute18"
+    ],
+    "DDL": [
+      {
+        "Name": "Packaging_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "Chamber_Condition",
+        "Type": "string"
+      },
+      {
+        "Name": "Packaging_Orientation",
+        "Type": "string"
+      },
+      {
+        "Name": "r_src_id",
+        "Type": "bigint"
+      },
+      {
+        "Name": "timepoint_id",
+        "Type": "string"
+      },
+      {
+        "Name": "Stability_Type",
+        "Type": "string"
+      },
+      {
+        "Name": "Stability_id",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Relative_Humidity",
+        "Type": "string"
+      },
+      {
+        "Name": "Upper_Temperature",
+        "Type": "string"
+      },
+      {
+        "Name": "Lower_Temperature",
+        "Type": "string"
+      },
+      {
+        "Name": "Temperature",
+        "Type": "string"
+      },
+      {
+        "Name": "Upper_Temperature_Unit",
+        "Type": "string"
+      },
+      {
+        "Name": "Lower_Temperature_Unit",
+        "Type": "string"
+      },
+      {
+        "Name": "Temperature_Unit",
+        "Type": "string"
+      },
+      {
+        "Name": "Schedule_Plan_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Schedule_Plan_Item_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Attribute17",
+        "Type": "string"
+      },
+      {
+        "Name": "Attribute18",
+        "Type": "bigint"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_LIMS_Test",
+    "PK": [
+      "Test_ID",
+      "Test_Method_Version_ID",
+      "test_uid"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "Test_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Method_Version_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Method_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Method_Version_Effective_Date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "Test_Method_Reportable_Name",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Method_Reportable_Number",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Method_Category",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Method_CompenDialRef",
+        "Type": "string"
+      },
+      {
+        "Name": "Source_System_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "dap_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "r_src_id",
+        "Type": "bigint"
+      },
+      {
+        "Name": "src_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "fclty_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_nm",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_cmnt",
+        "Type": "string"
+      },
+      {
+        "Name": "rcrd_sts_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "test_uid",
+        "Type": "string"
+      },
+      {
+        "Name": "test_id",
+        "Type": "string"
+      },
+      {
+        "Name": "test_status",
+        "Type": "string"
+      },
+      {
+        "Name": "test_method",
+        "Type": "string"
+      },
+      {
+        "Name": "test_method_version",
+        "Type": "string"
+      },
+      {
+        "Name": "parameter_list",
+        "Type": "string"
+      },
+      {
+        "Name": "parameter_list_version",
+        "Type": "string"
+      },
+      {
+        "Name": "parameter_list_variant",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_uid",
+        "Type": "string"
+      },
+      {
+        "Name": "test_instance_count",
+        "Type": "bigint"
+      },
+      {
+        "Name": "retest_identifier",
+        "Type": "bigint"
+      },
+      {
+        "Name": "required_replicates",
+        "Type": "bigint"
+      },
+      {
+        "Name": "replicate_identifier",
+        "Type": "bigint"
+      },
+      {
+        "Name": "iteminstance",
+        "Type": "bigint"
+      },
+      {
+        "Name": "data_location",
+        "Type": "string"
+      },
+      {
+        "Name": "completion_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "completion_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "approval_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "approval_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_cancelled_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_cancelled_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_approvalready_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_approvalready_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "final_value_flag",
+        "Type": "string"
+      },
+      {
+        "Name": "alternate_test_method",
+        "Type": "string"
+      },
+      {
+        "Name": "analytical_method_version",
+        "Type": "string"
+      },
+      {
+        "Name": "test_specification_status",
+        "Type": "string"
+      },
+      {
+        "Name": "test_start_text",
+        "Type": "string"
+      },
+      {
+        "Name": "test_end_text",
+        "Type": "string"
+      },
+      {
+        "Name": "test_start_mask_text",
+        "Type": "string"
+      },
+      {
+        "Name": "test_end_mask_text",
+        "Type": "string"
+      },
+      {
+        "Name": "ins_tmstmp",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "upd_tmstmp",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "trnsctn_typ_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "trnsctn_user_id",
+        "Type": "string"
+      },
+      {
+        "Name": "trnsctn_run_id",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "Batch_Inspection_Lot_Batch_LIMS_Test",
+    "PK": [
+      "Inspection_Lot_Number",
+      "Test_ID",
+      "Test_Method_Version",
+      "Inspection_Lot_ID"
+    ],
+    "NN": [
+      "Attribute6"
+    ],
+    "DDL": [
+      {
+        "Name": "Inspection_Lot_Number",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_ID",
+        "Type": "string"
+      },
+      {
+        "Name": "Test_Method_Version",
+        "Type": "string"
+      },
+      {
+        "Name": "Source_System_Description",
+        "Type": "string"
+      },
+      {
+        "Name": "Inspection_Lot_ID",
+        "Type": "bigint"
+      },
+      {
+        "Name": "Attribute6",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "con_qclab_stability_protocol",
+    "PK": [
+      "protocol_id"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "fclty_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_nm",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_cmnt",
+        "Type": "bigint"
+      },
+      {
+        "Name": "src_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "lims_rcrd_sts_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "r_src_id",
+        "Type": "bigint"
+      },
+      {
+        "Name": "protocol_id",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_version",
+        "Type": "string"
+      },
+      {
+        "Name": "version_status",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_name",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_type",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_description",
+        "Type": "string"
+      },
+      {
+        "Name": "department",
+        "Type": "string"
+      },
+      {
+        "Name": "created_by",
+        "Type": "string"
+      },
+      {
+        "Name": "migrated_user",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "con_lims_sample",
+    "PK": [
+      "sample_uid"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "dap_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "r_src_id",
+        "Type": "bigint"
+      },
+      {
+        "Name": "src_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "fclty_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_nm",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_cmnt",
+        "Type": "string"
+      },
+      {
+        "Name": "rcrd_sts_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_uid",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_id",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_name",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_type",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_status",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_description",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_priority",
+        "Type": "string"
+      },
+      {
+        "Name": "collected_by",
+        "Type": "string"
+      },
+      {
+        "Name": "parent_sample_id",
+        "Type": "string"
+      },
+      {
+        "Name": "assigned_workcenter_plant",
+        "Type": "string"
+      },
+      {
+        "Name": "submitting_workcenter_plant",
+        "Type": "string"
+      },
+      {
+        "Name": "batch",
+        "Type": "string"
+      },
+      {
+        "Name": "sap_batch",
+        "Type": "string"
+      },
+      {
+        "Name": "material",
+        "Type": "string"
+      },
+      {
+        "Name": "collection_point",
+        "Type": "string"
+      },
+      {
+        "Name": "location_name",
+        "Type": "string"
+      },
+      {
+        "Name": "manufacturing_stage",
+        "Type": "string"
+      },
+      {
+        "Name": "em_building",
+        "Type": "string"
+      },
+      {
+        "Name": "em_functional_area",
+        "Type": "string"
+      },
+      {
+        "Name": "em_site",
+        "Type": "string"
+      },
+      {
+        "Name": "em_program",
+        "Type": "string"
+      },
+      {
+        "Name": "em_sampling_point",
+        "Type": "string"
+      },
+      {
+        "Name": "required_quantity",
+        "Type": "bigint"
+      },
+      {
+        "Name": "total_quantity",
+        "Type": "bigint"
+      },
+      {
+        "Name": "sample_unit",
+        "Type": "string"
+      },
+      {
+        "Name": "total_test_quantity",
+        "Type": "bigint"
+      },
+      {
+        "Name": "test_unit",
+        "Type": "string"
+      },
+      {
+        "Name": "available_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "available_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "approval_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "approval_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "due_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "due_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "early_due_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "early_due_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "sampled_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "sampled_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "received_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "received_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "scheduled_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "scheduled_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "storage_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "storage_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "pull_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "pull_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "manufacturing_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "manufacturing_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "recon_start_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "recon_start_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "recon_store_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "recon_store_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "cancelled_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "cancelled_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "destruction_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "destruction_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "cancelled_description",
+        "Type": "string"
+      },
+      {
+        "Name": "cancelled_detail",
+        "Type": "string"
+      },
+      {
+        "Name": "cancelled_by",
+        "Type": "string"
+      },
+      {
+        "Name": "product",
+        "Type": "string"
+      },
+      {
+        "Name": "packaging",
+        "Type": "string"
+      },
+      {
+        "Name": "packaging_capacity",
+        "Type": "bigint"
+      },
+      {
+        "Name": "packaging_unit",
+        "Type": "string"
+      },
+      {
+        "Name": "packages",
+        "Type": "bigint"
+      },
+      {
+        "Name": "chamber_storage_location",
+        "Type": "string"
+      },
+      {
+        "Name": "inventory_orientation",
+        "Type": "string"
+      },
+      {
+        "Name": "inventory_study_chamber_condition_id",
+        "Type": "string"
+      },
+      {
+        "Name": "diluent",
+        "Type": "string"
+      },
+      {
+        "Name": "diluent_quantity",
+        "Type": "bigint"
+      },
+      {
+        "Name": "diluent_unit",
+        "Type": "string"
+      },
+      {
+        "Name": "recon_orientation",
+        "Type": "string"
+      },
+      {
+        "Name": "recon_stored_quantity",
+        "Type": "bigint"
+      },
+      {
+        "Name": "recon_store_unit",
+        "Type": "string"
+      },
+      {
+        "Name": "recon_timepoint_interval_quantity",
+        "Type": "bigint"
+      },
+      {
+        "Name": "recon_timepoint_interval_unit",
+        "Type": "string"
+      },
+      {
+        "Name": "recon_study_chamber_condition_id",
+        "Type": "string"
+      },
+      {
+        "Name": "stability_study_uid",
+        "Type": "string"
+      },
+      {
+        "Name": "first_registered_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "first_registered_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "first_inprogress_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "first_inprogress_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "first_unreceived_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "first_unreceived_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_approvalready_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_approvalready_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_completion_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_completion_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_suspended_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_suspended_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_cancellation_date",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "last_cancellation_date_utc",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "sample_pulled_flag",
+        "Type": "string"
+      },
+      {
+        "Name": "secondary_status",
+        "Type": "string"
+      },
+      {
+        "Name": "handling_instructions",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_comments",
+        "Type": "string"
+      },
+      {
+        "Name": "notes",
+        "Type": "string"
+      },
+      {
+        "Name": "justification",
+        "Type": "string"
+      },
+      {
+        "Name": "created_by",
+        "Type": "string"
+      },
+      {
+        "Name": "migrated_user",
+        "Type": "string"
+      },
+      {
+        "Name": "sample_specification_status",
+        "Type": "string"
+      },
+      {
+        "Name": "ins_tmstmp",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "upd_tmstmp",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "trnsctn_typ_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "trnsctn_user_id",
+        "Type": "string"
+      },
+      {
+        "Name": "trnsctn_run_id",
+        "Type": "string"
+      }
+    ]
+  },
+  {
+    "Table_name": "con_lims_stability_protocol",
+    "PK": [
+      "protocol_uid"
+    ],
+    "NN": [],
+    "DDL": [
+      {
+        "Name": "dap_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "r_src_id",
+        "Type": "bigint"
+      },
+      {
+        "Name": "src_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "fclty_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_nm",
+        "Type": "string"
+      },
+      {
+        "Name": "src_inst_cmnt",
+        "Type": "string"
+      },
+      {
+        "Name": "rcrd_sts_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_uid",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_id",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_name",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_version",
+        "Type": "string"
+      },
+      {
+        "Name": "version_status",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_type",
+        "Type": "string"
+      },
+      {
+        "Name": "protocol_description",
+        "Type": "string"
+      },
+      {
+        "Name": "department",
+        "Type": "string"
+      },
+      {
+        "Name": "created_by",
+        "Type": "string"
+      },
+      {
+        "Name": "migrated_user",
+        "Type": "string"
+      },
+      {
+        "Name": "ins_tmstmp",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "upd_tmstmp",
+        "Type": "timestamp"
+      },
+      {
+        "Name": "trnsctn_typ_cd",
+        "Type": "string"
+      },
+      {
+        "Name": "trnsctn_user_id",
+        "Type": "string"
+      },
+      {
+        "Name": "trnsctn_run_id",
+        "Type": "string"
+      }
+    ]
+  }
+]
